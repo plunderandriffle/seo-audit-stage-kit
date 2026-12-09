@@ -1,0 +1,495 @@
+{
+ "generated_from": "test-prospects.csv",
+ "engine": "seo-gaps seo_gap_scan.py (SEO Audit Factory engine port), invoked per site \u2014 checks/scores/findings unchanged",
+ "ranking": "Tier 0 (no website) first; scan-failed next (unknown, never scored); then lowest score first; independents ahead of chains on ties (chain = heuristic)",
+ "count": 8,
+ "prospects": [
+  {
+   "name": "The Charm Bar",
+   "city": "North Wilkesboro NC",
+   "website": "",
+   "chain_likely": false,
+   "chain_signals": [],
+   "chain_note": "no chain signal from the heuristic",
+   "tier": "tier0",
+   "tier_label": "Tier 0 \u2014 no website",
+   "score": null,
+   "grade": null,
+   "limited": false,
+   "top_gaps": [],
+   "not_measured": [],
+   "scan_error": null,
+   "outreach_angle": "No website at all \u2014 nothing of their own for Google or AI search to find; the first website is the whole opportunity.",
+   "rank": 1
+  },
+  {
+   "name": "Poole's Diner",
+   "city": "Raleigh NC",
+   "website": "https://www.poolesdiner.com",
+   "chain_likely": false,
+   "chain_signals": [],
+   "chain_note": "no chain signal from the heuristic",
+   "tier": "scan_failed",
+   "tier_label": "Scan failed \u2014 opportunity unknown",
+   "score": null,
+   "grade": null,
+   "limited": false,
+   "top_gaps": [],
+   "not_measured": [],
+   "scan_error": "scan timed out after 180s",
+   "outreach_angle": "Site could not be scanned \u2014 check the site by hand before any outreach; no angle until something is measured.",
+   "rank": 2
+  },
+  {
+   "name": "Domino's Pizza",
+   "city": "Raleigh NC",
+   "website": "https://www.dominos.com",
+   "chain_likely": true,
+   "chain_signals": [
+    "name matches known chain/franchise list: 'domino's'",
+    "same business name appears 2 times in this input (multi-location signal)",
+    "website domain dominos.com is shared by 2 rows in this input (multi-location signal)"
+   ],
+   "chain_note": "heuristic only \u2014 a sorting hint, not a verified ownership fact",
+   "tier": "scored",
+   "tier_label": "Scored",
+   "score": 56,
+   "grade": "D",
+   "limited": true,
+   "limited_reason": null,
+   "final_url": "https://www.dominos.com",
+   "top_gaps": [
+    {
+     "severity": "critical",
+     "title": "Homepage has no title tag",
+     "evidence": "<title> element is empty or missing",
+     "fix": "Write a 50-60 character title: what you do + where you do it + brand.",
+     "effort": "quick"
+    },
+    {
+     "severity": "high",
+     "title": "Homepage has no H1 heading",
+     "evidence": "Zero <h1> elements found",
+     "fix": "Add one clear H1 near the top stating your primary offer.",
+     "effort": "quick"
+    },
+    {
+     "severity": "high",
+     "title": "Homepage has very little text",
+     "evidence": "0 words of visible text found",
+     "fix": "Add the content customers actually search for: services, areas served, proof, FAQs.",
+     "effort": "medium"
+    }
+   ],
+   "not_measured": [
+    {
+     "id": "broken-links",
+     "category": "technical",
+     "reason": "Not enough links found to test"
+    },
+    {
+     "id": "alt-coverage",
+     "category": "content",
+     "reason": "No images found"
+    },
+    {
+     "id": "title-uniqueness",
+     "category": "content",
+     "reason": "0 unique titles across 0 pages checked"
+    },
+    {
+     "id": "freshness-signals",
+     "category": "content",
+     "reason": "No dates or <time> elements found on homepage"
+    },
+    {
+     "id": "first-hand-proof",
+     "category": "ai",
+     "reason": "Not enough homepage text to evaluate"
+    },
+    {
+     "id": "ai-slop-language",
+     "category": "ai",
+     "reason": "Not evaluated: homepage has 0 words (factory evaluates at 120+)"
+    },
+    {
+     "id": "nap-consistency",
+     "category": "local",
+     "reason": "No contact/about page found in navigation sample"
+    },
+    {
+     "id": "review-signals",
+     "category": "local",
+     "reason": "No review markup on homepage (only add markup for real, on-page reviews)"
+    },
+    {
+     "id": "lazy-images",
+     "category": "performance",
+     "reason": "No images"
+    },
+    {
+     "id": "image-dimensions",
+     "category": "performance",
+     "reason": "0 of 0 images missing width/height"
+    }
+   ],
+   "scan_error": null,
+   "outreach_angle": "Lead gap: Homepage has no title tag \u2014 <title> element is empty or missing",
+   "rank": 3
+  },
+  {
+   "name": "Domino's Pizza",
+   "city": "Durham NC",
+   "website": "https://www.dominos.com",
+   "chain_likely": true,
+   "chain_signals": [
+    "name matches known chain/franchise list: 'domino's'",
+    "same business name appears 2 times in this input (multi-location signal)",
+    "website domain dominos.com is shared by 2 rows in this input (multi-location signal)"
+   ],
+   "chain_note": "heuristic only \u2014 a sorting hint, not a verified ownership fact",
+   "tier": "scored",
+   "tier_label": "Scored",
+   "score": 56,
+   "grade": "D",
+   "limited": true,
+   "limited_reason": null,
+   "final_url": "https://www.dominos.com",
+   "top_gaps": [
+    {
+     "severity": "critical",
+     "title": "Homepage has no title tag",
+     "evidence": "<title> element is empty or missing",
+     "fix": "Write a 50-60 character title: what you do + where you do it + brand.",
+     "effort": "quick"
+    },
+    {
+     "severity": "high",
+     "title": "Homepage has no H1 heading",
+     "evidence": "Zero <h1> elements found",
+     "fix": "Add one clear H1 near the top stating your primary offer.",
+     "effort": "quick"
+    },
+    {
+     "severity": "high",
+     "title": "Homepage has very little text",
+     "evidence": "0 words of visible text found",
+     "fix": "Add the content customers actually search for: services, areas served, proof, FAQs.",
+     "effort": "medium"
+    }
+   ],
+   "not_measured": [
+    {
+     "id": "broken-links",
+     "category": "technical",
+     "reason": "Not enough links found to test"
+    },
+    {
+     "id": "alt-coverage",
+     "category": "content",
+     "reason": "No images found"
+    },
+    {
+     "id": "title-uniqueness",
+     "category": "content",
+     "reason": "0 unique titles across 0 pages checked"
+    },
+    {
+     "id": "freshness-signals",
+     "category": "content",
+     "reason": "No dates or <time> elements found on homepage"
+    },
+    {
+     "id": "first-hand-proof",
+     "category": "ai",
+     "reason": "Not enough homepage text to evaluate"
+    },
+    {
+     "id": "ai-slop-language",
+     "category": "ai",
+     "reason": "Not evaluated: homepage has 0 words (factory evaluates at 120+)"
+    },
+    {
+     "id": "nap-consistency",
+     "category": "local",
+     "reason": "No contact/about page found in navigation sample"
+    },
+    {
+     "id": "review-signals",
+     "category": "local",
+     "reason": "No review markup on homepage (only add markup for real, on-page reviews)"
+    },
+    {
+     "id": "lazy-images",
+     "category": "performance",
+     "reason": "No images"
+    },
+    {
+     "id": "image-dimensions",
+     "category": "performance",
+     "reason": "0 of 0 images missing width/height"
+    }
+   ],
+   "scan_error": null,
+   "outreach_angle": "Lead gap: Homepage has no title tag \u2014 <title> element is empty or missing",
+   "rank": 4
+  },
+  {
+   "name": "Randy's Pizza",
+   "city": "Raleigh NC",
+   "website": "https://www.randyspizza.com",
+   "chain_likely": false,
+   "chain_signals": [],
+   "chain_note": "no chain signal from the heuristic",
+   "tier": "scored",
+   "tier_label": "Scored",
+   "score": 58,
+   "grade": "D",
+   "limited": true,
+   "limited_reason": null,
+   "final_url": "https://www.randyspizza.com",
+   "top_gaps": [
+    {
+     "severity": "high",
+     "title": "XML sitemap missing or empty",
+     "evidence": "No valid sitemap.xml found at /sitemap.xml or declared in robots.txt",
+     "fix": "Generate a sitemap (most CMSs and plugins do this with one toggle) and reference it in robots.txt and Search Console.",
+     "effort": "quick"
+    },
+    {
+     "severity": "high",
+     "title": "Homepage has no H1 heading",
+     "evidence": "Zero <h1> elements found",
+     "fix": "Add one clear H1 near the top stating your primary offer.",
+     "effort": "quick"
+    },
+    {
+     "severity": "high",
+     "title": "Homepage has very little text",
+     "evidence": "8 words of visible text found",
+     "fix": "Add the content customers actually search for: services, areas served, proof, FAQs.",
+     "effort": "medium"
+    }
+   ],
+   "not_measured": [
+    {
+     "id": "broken-links",
+     "category": "technical",
+     "reason": "Not enough links found to test"
+    },
+    {
+     "id": "alt-coverage",
+     "category": "content",
+     "reason": "No images found"
+    },
+    {
+     "id": "thin-pages",
+     "category": "content",
+     "reason": "No internal pages sampled"
+    },
+    {
+     "id": "title-uniqueness",
+     "category": "content",
+     "reason": "1 unique titles across 1 pages checked"
+    },
+    {
+     "id": "freshness-signals",
+     "category": "content",
+     "reason": "No dates or <time> elements found on homepage"
+    },
+    {
+     "id": "first-hand-proof",
+     "category": "ai",
+     "reason": "Not enough homepage text to evaluate"
+    },
+    {
+     "id": "ai-slop-language",
+     "category": "ai",
+     "reason": "Not evaluated: homepage has 8 words (factory evaluates at 120+)"
+    },
+    {
+     "id": "nap-consistency",
+     "category": "local",
+     "reason": "No contact/about page found in navigation sample"
+    },
+    {
+     "id": "review-signals",
+     "category": "local",
+     "reason": "No review markup on homepage (only add markup for real, on-page reviews)"
+    },
+    {
+     "id": "lazy-images",
+     "category": "performance",
+     "reason": "No images"
+    },
+    {
+     "id": "image-dimensions",
+     "category": "performance",
+     "reason": "0 of 0 images missing width/height"
+    }
+   ],
+   "scan_error": null,
+   "outreach_angle": "Lead gap: XML sitemap missing or empty \u2014 No valid sitemap.xml found at /sitemap.xml or declared in robots.txt",
+   "rank": 5
+  },
+  {
+   "name": "Bida Manda",
+   "city": "Raleigh NC",
+   "website": "https://www.bidamanda.com",
+   "chain_likely": false,
+   "chain_signals": [],
+   "chain_note": "no chain signal from the heuristic",
+   "tier": "scored",
+   "tier_label": "Scored",
+   "score": 65,
+   "grade": "D",
+   "limited": false,
+   "limited_reason": null,
+   "final_url": "https://www.bidamanda.com",
+   "top_gaps": [
+    {
+     "severity": "high",
+     "title": "Homepage has no H1 heading",
+     "evidence": "Zero <h1> elements found",
+     "fix": "Add one clear H1 near the top stating your primary offer.",
+     "effort": "quick"
+    },
+    {
+     "severity": "high",
+     "title": "Slow server response (1464ms)",
+     "evidence": "Time to first byte: 1464ms",
+     "fix": "Add page caching, check your hosting plan, or move to a host/CDN with edge caching.",
+     "effort": "medium"
+    },
+    {
+     "severity": "medium",
+     "title": "Title tag is too short",
+     "evidence": "Current title (10 chars): \"Bida Manda\"",
+     "fix": "Expand it to describe your main service and location.",
+     "effort": "quick"
+    }
+   ],
+   "not_measured": [
+    {
+     "id": "freshness-signals",
+     "category": "content",
+     "reason": "No dates or <time> elements found on homepage"
+    },
+    {
+     "id": "review-signals",
+     "category": "local",
+     "reason": "No review markup on homepage (only add markup for real, on-page reviews)"
+    }
+   ],
+   "scan_error": null,
+   "outreach_angle": "Lead gap: Homepage has no H1 heading \u2014 Zero <h1> elements found",
+   "rank": 6
+  },
+  {
+   "name": "Lucia's Curated Fashion",
+   "city": "Wake Forest NC",
+   "website": "https://www.luciascuratedfashion.com",
+   "chain_likely": false,
+   "chain_signals": [],
+   "chain_note": "no chain signal from the heuristic",
+   "tier": "scored",
+   "tier_label": "Scored",
+   "score": 70,
+   "grade": "C",
+   "limited": false,
+   "limited_reason": null,
+   "final_url": "https://www.luciascuratedfashion.com",
+   "top_gaps": [
+    {
+     "severity": "critical",
+     "title": "Homepage is marked noindex",
+     "evidence": "<meta name=\"robots\" content=\"noindex\">",
+     "fix": "Remove noindex from the homepage meta robots tag and request indexing in Google Search Console.",
+     "effort": "quick"
+    },
+    {
+     "severity": "high",
+     "title": "XML sitemap missing or empty",
+     "evidence": "No valid sitemap.xml found at /sitemap.xml or declared in robots.txt",
+     "fix": "Generate a sitemap (most CMSs and plugins do this with one toggle) and reference it in robots.txt and Search Console.",
+     "effort": "quick"
+    },
+    {
+     "severity": "high",
+     "title": "10 broken internal link(s) found",
+     "evidence": "https://www.luciascuratedfashion.com/shop-lucias returned 403; https://www.luciascuratedfashion.com/consign returned 403; https://www.luciascuratedfashion.com/our-story returned 403; https://www.luciascuratedfashion.com returned an error; https://www.luciascuratedfashion.com/events returned 403",
+     "fix": "Fix or remove the broken links listed in the evidence.",
+     "effort": "quick"
+    }
+   ],
+   "not_measured": [
+    {
+     "id": "review-signals",
+     "category": "local",
+     "reason": "No review markup on homepage (only add markup for real, on-page reviews)"
+    }
+   ],
+   "scan_error": null,
+   "outreach_angle": "Lead gap: Homepage is marked noindex \u2014 <meta name=\"robots\" content=\"noindex\">",
+   "rank": 7
+  },
+  {
+   "name": "Angus Barn",
+   "city": "Raleigh NC",
+   "website": "https://www.angusbarn.com",
+   "chain_likely": false,
+   "chain_signals": [],
+   "chain_note": "no chain signal from the heuristic",
+   "tier": "scored",
+   "tier_label": "Scored",
+   "score": 71,
+   "grade": "C",
+   "limited": false,
+   "limited_reason": null,
+   "final_url": "https://www.angusbarn.com",
+   "top_gaps": [
+    {
+     "severity": "high",
+     "title": "No structured data found",
+     "evidence": "Zero application/ld+json blocks on the homepage",
+     "fix": "Add Organization + WebSite schema sitewide, LocalBusiness schema if you serve a local area, and FAQPage where FAQs exist.",
+     "effort": "medium"
+    },
+    {
+     "severity": "high",
+     "title": "Slow server response (1524ms)",
+     "evidence": "Time to first byte: 1524ms",
+     "fix": "Add page caching, check your hosting plan, or move to a host/CDN with edge caching.",
+     "effort": "medium"
+    },
+    {
+     "severity": "medium",
+     "title": "Title tag is too long",
+     "evidence": "Current title (73 chars): \"Angus Barn Steakhouse Raleigh NC - Fine Wines - Holiday Events - Weddings\"",
+     "fix": "Tighten it to under about 60 characters with the important words first.",
+     "effort": "quick"
+    }
+   ],
+   "not_measured": [
+    {
+     "id": "freshness-signals",
+     "category": "content",
+     "reason": "No dates or <time> elements found on homepage"
+    },
+    {
+     "id": "first-hand-proof",
+     "category": "ai",
+     "reason": "Not enough homepage text to evaluate"
+    },
+    {
+     "id": "review-signals",
+     "category": "local",
+     "reason": "No review markup on homepage (only add markup for real, on-page reviews)"
+    }
+   ],
+   "scan_error": null,
+   "outreach_angle": "Lead gap: No structured data found \u2014 Zero application/ld+json blocks on the homepage",
+   "rank": 8
+  }
+ ]
+}

@@ -1,0 +1,1197 @@
+{
+ "generated_from": "Grand Openings import \u2014 RANKING-LATEST.md + per-business scan reports in /home/hatch/workspace/goals/grand-openings-outreach/hidden_files/seo-reports",
+ "ranking_file_date": "2026-11-24",
+ "engine": "seo-gaps seo_gap_scan.py \u2014 scores/findings REUSED from the Grand Openings pipeline's own scan reports, passed through unchanged; nothing was rescanned",
+ "ranking": "Tier 0 (no website) first; unknown next (never scored); then lowest score first; independents ahead of chains on ties (chain = heuristic)",
+ "count": 16,
+ "duplicates_dropped": [],
+ "prospects": [
+  {
+   "name": "Burning Rice",
+   "city": "Prosper, TX",
+   "website": "",
+   "chain_likely": false,
+   "chain_signals": [],
+   "chain_note": "no chain signal from the heuristic",
+   "source": "grand-openings",
+   "go_rank": 2,
+   "tier": "tier0",
+   "tier_label": "Tier 0 \u2014 no website",
+   "score": null,
+   "grade": null,
+   "limited": false,
+   "top_gaps": [],
+   "not_measured": [],
+   "scan_error": null,
+   "score_source": "Grand Openings ranking 2026-11-24 \u2014 no website found by the pipeline; nothing to scan",
+   "outreach_angle": "No website at all \u2014 nothing of their own for Google or AI search to find; the first website is the whole opportunity.",
+   "rank": 1
+  },
+  {
+   "name": "Landie Beauty Supply",
+   "city": "Parrish, FL",
+   "website": "",
+   "chain_likely": false,
+   "chain_signals": [],
+   "chain_note": "no chain signal from the heuristic",
+   "source": "grand-openings",
+   "go_rank": 1,
+   "tier": "tier0",
+   "tier_label": "Tier 0 \u2014 no website",
+   "score": null,
+   "grade": null,
+   "limited": false,
+   "top_gaps": [],
+   "not_measured": [],
+   "scan_error": null,
+   "score_source": "Grand Openings ranking 2026-11-24 \u2014 no website found by the pipeline; nothing to scan",
+   "outreach_angle": "No website at all \u2014 nothing of their own for Google or AI search to find; the first website is the whole opportunity.",
+   "rank": 2
+  },
+  {
+   "name": "Starry Eyes Bar",
+   "city": "Austin, TX",
+   "website": "",
+   "chain_likely": false,
+   "chain_signals": [],
+   "chain_note": "no chain signal from the heuristic",
+   "source": "grand-openings",
+   "go_rank": 3,
+   "tier": "tier0",
+   "tier_label": "Tier 0 \u2014 no website",
+   "score": null,
+   "grade": null,
+   "limited": false,
+   "top_gaps": [],
+   "not_measured": [],
+   "scan_error": null,
+   "score_source": "Grand Openings ranking 2026-11-24 \u2014 no website found by the pipeline; nothing to scan",
+   "outreach_angle": "No website at all \u2014 nothing of their own for Google or AI search to find; the first website is the whole opportunity.",
+   "rank": 3
+  },
+  {
+   "name": "Surge St. Pete",
+   "city": "St. Petersburg, FL",
+   "website": "",
+   "chain_likely": false,
+   "chain_signals": [],
+   "chain_note": "no chain signal from the heuristic",
+   "source": "grand-openings",
+   "go_rank": 4,
+   "tier": "tier0",
+   "tier_label": "Tier 0 \u2014 no website",
+   "score": null,
+   "grade": null,
+   "limited": false,
+   "top_gaps": [],
+   "not_measured": [],
+   "scan_error": null,
+   "score_source": "Grand Openings ranking 2026-11-24 \u2014 no website found by the pipeline; nothing to scan",
+   "outreach_angle": "No website at all \u2014 nothing of their own for Google or AI search to find; the first website is the whole opportunity.",
+   "rank": 4
+  },
+  {
+   "name": "Lucia's Curated Fashion",
+   "city": "Wake Forest",
+   "website": "https://www.luciascuratedfashion.com/",
+   "chain_likely": false,
+   "chain_signals": [],
+   "chain_note": "no chain signal from the heuristic",
+   "source": "grand-openings",
+   "go_rank": 5,
+   "tier": "scored",
+   "tier_label": "Scored",
+   "score": 26,
+   "grade": "F",
+   "limited": true,
+   "limited_reason": "HTTP 403: the site serves a bot challenge (cloudflare)",
+   "final_url": "https://www.luciascuratedfashion.com/",
+   "top_gaps": [
+    {
+     "severity": "critical",
+     "title": "Bot protection challenges automated crawlers",
+     "evidence": "HTTP 403: the site serves a bot challenge (cloudflare); Response status: 403; Server: cloudflare; robots.txt was not reachable either",
+     "fix": "Ask whoever manages your hosting/CDN to allowlist known-good crawlers (search-engine verification and the major AI crawler user-agents) and review any \"Bot Fight Mode\" or challenge rules that apply to the whole site. Then re-run this audit - a full report unlocks once our crawler can read the page.",
+     "effort": "medium"
+    },
+    {
+     "severity": "medium",
+     "title": "No reachable robots.txt",
+     "evidence": "Request to https://www.luciascuratedfashion.com/robots.txt returned no parseable content",
+     "fix": "Publish a robots.txt that references your sitemap and, if you like, explicit AI-crawler rules.",
+     "effort": "quick"
+    },
+    {
+     "severity": "medium",
+     "title": "No sitemap found",
+     "evidence": "No sitemap declared in robots.txt; /sitemap.xml and /sitemap_index.xml did not answer",
+     "fix": "Publish an XML sitemap (most CMS platforms generate one) and declare it in robots.txt.",
+     "effort": "quick"
+    }
+   ],
+   "not_measured": [
+    {
+     "id": "structured-data",
+     "category": "ai",
+     "reason": "Could not verify: page content was not readable"
+    },
+    {
+     "id": "question-content",
+     "category": "ai",
+     "reason": "Could not verify: page content was not readable"
+    },
+    {
+     "id": "answer-format",
+     "category": "ai",
+     "reason": "Could not verify: page content was not readable"
+    },
+    {
+     "id": "redirect-chain",
+     "category": "technical",
+     "reason": "Not measured in limited mode: page content was not readable"
+    },
+    {
+     "id": "ai-block-headers",
+     "category": "technical",
+     "reason": "Not measured in limited mode: page content was not readable"
+    },
+    {
+     "id": "xml-sitemap",
+     "category": "technical",
+     "reason": "Not measured in limited mode: page content was not readable"
+    },
+    {
+     "id": "indexable",
+     "category": "technical",
+     "reason": "Not measured in limited mode: page content was not readable"
+    },
+    {
+     "id": "canonical",
+     "category": "technical",
+     "reason": "Not measured in limited mode: page content was not readable"
+    },
+    {
+     "id": "viewport",
+     "category": "technical",
+     "reason": "Not measured in limited mode: page content was not readable"
+    },
+    {
+     "id": "security-headers",
+     "category": "technical",
+     "reason": "Not measured in limited mode: page content was not readable"
+    },
+    {
+     "id": "broken-links",
+     "category": "technical",
+     "reason": "Not measured in limited mode: page content was not readable"
+    },
+    {
+     "id": "compression",
+     "category": "technical",
+     "reason": "Not measured in limited mode: page content was not readable"
+    },
+    {
+     "id": "favicon",
+     "category": "technical",
+     "reason": "Not measured in limited mode: page content was not readable"
+    },
+    {
+     "id": "lang",
+     "category": "technical",
+     "reason": "Not measured in limited mode: page content was not readable"
+    },
+    {
+     "id": "title",
+     "category": "content",
+     "reason": "Not measured in limited mode: page content was not readable"
+    },
+    {
+     "id": "meta-description",
+     "category": "content",
+     "reason": "Not measured in limited mode: page content was not readable"
+    },
+    {
+     "id": "h1",
+     "category": "content",
+     "reason": "Not measured in limited mode: page content was not readable"
+    },
+    {
+     "id": "heading-structure",
+     "category": "content",
+     "reason": "Not measured in limited mode: page content was not readable"
+    },
+    {
+     "id": "alt-coverage",
+     "category": "content",
+     "reason": "Not measured in limited mode: page content was not readable"
+    },
+    {
+     "id": "internal-links",
+     "category": "content",
+     "reason": "Not measured in limited mode: page content was not readable"
+    },
+    {
+     "id": "home-word-count",
+     "category": "content",
+     "reason": "Not measured in limited mode: page content was not readable"
+    },
+    {
+     "id": "thin-pages",
+     "category": "content",
+     "reason": "Not measured in limited mode: page content was not readable"
+    },
+    {
+     "id": "title-uniqueness",
+     "category": "content",
+     "reason": "Not measured in limited mode: page content was not readable"
+    },
+    {
+     "id": "og-tags",
+     "category": "content",
+     "reason": "Not measured in limited mode: page content was not readable"
+    },
+    {
+     "id": "freshness-signals",
+     "category": "content",
+     "reason": "Not measured in limited mode: page content was not readable"
+    },
+    {
+     "id": "machine-contact",
+     "category": "ai",
+     "reason": "Not measured in limited mode: page content was not readable"
+    },
+    {
+     "id": "og-ai-meta",
+     "category": "ai",
+     "reason": "Not measured in limited mode: page content was not readable"
+    },
+    {
+     "id": "first-hand-proof",
+     "category": "ai",
+     "reason": "Not measured in limited mode: page content was not readable"
+    },
+    {
+     "id": "ai-slop-language",
+     "category": "ai",
+     "reason": "Not measured in limited mode: page content was not readable"
+    },
+    {
+     "id": "localbusiness-schema",
+     "category": "local",
+     "reason": "Not measured in limited mode: page content was not readable"
+    },
+    {
+     "id": "tel-link",
+     "category": "local",
+     "reason": "Not measured in limited mode: page content was not readable"
+    },
+    {
+     "id": "address-visible",
+     "category": "local",
+     "reason": "Not measured in limited mode: page content was not readable"
+    },
+    {
+     "id": "nap-consistency",
+     "category": "local",
+     "reason": "Not measured in limited mode: page content was not readable"
+    },
+    {
+     "id": "location-in-title",
+     "category": "local",
+     "reason": "Not measured in limited mode: page content was not readable"
+    },
+    {
+     "id": "map-embed",
+     "category": "local",
+     "reason": "Not measured in limited mode: page content was not readable"
+    },
+    {
+     "id": "review-signals",
+     "category": "local",
+     "reason": "Not measured in limited mode: page content was not readable"
+    },
+    {
+     "id": "hours",
+     "category": "local",
+     "reason": "Not measured in limited mode: page content was not readable"
+    },
+    {
+     "id": "ttfb",
+     "category": "performance",
+     "reason": "Not measured in limited mode: page content was not readable"
+    },
+    {
+     "id": "html-size",
+     "category": "performance",
+     "reason": "Not measured in limited mode: page content was not readable"
+    },
+    {
+     "id": "script-count",
+     "category": "performance",
+     "reason": "Not measured in limited mode: page content was not readable"
+    },
+    {
+     "id": "render-blocking",
+     "category": "performance",
+     "reason": "Not measured in limited mode: page content was not readable"
+    },
+    {
+     "id": "lazy-images",
+     "category": "performance",
+     "reason": "Not measured in limited mode: page content was not readable"
+    },
+    {
+     "id": "image-dimensions",
+     "category": "performance",
+     "reason": "Not measured in limited mode: page content was not readable"
+    },
+    {
+     "id": "perf-compression",
+     "category": "performance",
+     "reason": "Not measured in limited mode: page content was not readable"
+    },
+    {
+     "id": "cache-headers",
+     "category": "performance",
+     "reason": "Not measured in limited mode: page content was not readable"
+    }
+   ],
+   "scan_error": null,
+   "score_source": "Grand Openings auto SEO report (lucias.json, scan date 2026-11-23) \u2014 reused, not rescanned",
+   "score_note": null,
+   "outreach_angle": "Lead gap: Bot protection challenges automated crawlers \u2014 HTTP 403: the site serves a bot challenge (cloudflare); Response status: 403; Server: cloudflare; robots.txt was not reachable either",
+   "rank": 5
+  },
+  {
+   "name": "Palmetto Moon",
+   "city": "Cary",
+   "website": "https://www.palmettomoononline.com/",
+   "chain_likely": false,
+   "chain_signals": [],
+   "chain_note": "no chain signal from the heuristic",
+   "source": "grand-openings",
+   "go_rank": 6,
+   "tier": "scored",
+   "tier_label": "Scored",
+   "score": 26,
+   "grade": "F",
+   "limited": true,
+   "limited_reason": "HTTP 403: the site serves a bot challenge (cloudflare)",
+   "final_url": "https://www.palmettomoononline.com/",
+   "top_gaps": [
+    {
+     "severity": "critical",
+     "title": "Bot protection challenges automated crawlers",
+     "evidence": "HTTP 403: the site serves a bot challenge (cloudflare); Response status: 403; Server: cloudflare; robots.txt was not reachable either",
+     "fix": "Ask whoever manages your hosting/CDN to allowlist known-good crawlers (search-engine verification and the major AI crawler user-agents) and review any \"Bot Fight Mode\" or challenge rules that apply to the whole site. Then re-run this audit - a full report unlocks once our crawler can read the page.",
+     "effort": "medium"
+    },
+    {
+     "severity": "medium",
+     "title": "No reachable robots.txt",
+     "evidence": "Request to https://www.palmettomoononline.com/robots.txt returned no parseable content",
+     "fix": "Publish a robots.txt that references your sitemap and, if you like, explicit AI-crawler rules.",
+     "effort": "quick"
+    },
+    {
+     "severity": "medium",
+     "title": "No sitemap found",
+     "evidence": "No sitemap declared in robots.txt; /sitemap.xml and /sitemap_index.xml did not answer",
+     "fix": "Publish an XML sitemap (most CMS platforms generate one) and declare it in robots.txt.",
+     "effort": "quick"
+    }
+   ],
+   "not_measured": [
+    {
+     "id": "structured-data",
+     "category": "ai",
+     "reason": "Could not verify: page content was not readable"
+    },
+    {
+     "id": "question-content",
+     "category": "ai",
+     "reason": "Could not verify: page content was not readable"
+    },
+    {
+     "id": "answer-format",
+     "category": "ai",
+     "reason": "Could not verify: page content was not readable"
+    },
+    {
+     "id": "redirect-chain",
+     "category": "technical",
+     "reason": "Not measured in limited mode: page content was not readable"
+    },
+    {
+     "id": "ai-block-headers",
+     "category": "technical",
+     "reason": "Not measured in limited mode: page content was not readable"
+    },
+    {
+     "id": "xml-sitemap",
+     "category": "technical",
+     "reason": "Not measured in limited mode: page content was not readable"
+    },
+    {
+     "id": "indexable",
+     "category": "technical",
+     "reason": "Not measured in limited mode: page content was not readable"
+    },
+    {
+     "id": "canonical",
+     "category": "technical",
+     "reason": "Not measured in limited mode: page content was not readable"
+    },
+    {
+     "id": "viewport",
+     "category": "technical",
+     "reason": "Not measured in limited mode: page content was not readable"
+    },
+    {
+     "id": "security-headers",
+     "category": "technical",
+     "reason": "Not measured in limited mode: page content was not readable"
+    },
+    {
+     "id": "broken-links",
+     "category": "technical",
+     "reason": "Not measured in limited mode: page content was not readable"
+    },
+    {
+     "id": "compression",
+     "category": "technical",
+     "reason": "Not measured in limited mode: page content was not readable"
+    },
+    {
+     "id": "favicon",
+     "category": "technical",
+     "reason": "Not measured in limited mode: page content was not readable"
+    },
+    {
+     "id": "lang",
+     "category": "technical",
+     "reason": "Not measured in limited mode: page content was not readable"
+    },
+    {
+     "id": "title",
+     "category": "content",
+     "reason": "Not measured in limited mode: page content was not readable"
+    },
+    {
+     "id": "meta-description",
+     "category": "content",
+     "reason": "Not measured in limited mode: page content was not readable"
+    },
+    {
+     "id": "h1",
+     "category": "content",
+     "reason": "Not measured in limited mode: page content was not readable"
+    },
+    {
+     "id": "heading-structure",
+     "category": "content",
+     "reason": "Not measured in limited mode: page content was not readable"
+    },
+    {
+     "id": "alt-coverage",
+     "category": "content",
+     "reason": "Not measured in limited mode: page content was not readable"
+    },
+    {
+     "id": "internal-links",
+     "category": "content",
+     "reason": "Not measured in limited mode: page content was not readable"
+    },
+    {
+     "id": "home-word-count",
+     "category": "content",
+     "reason": "Not measured in limited mode: page content was not readable"
+    },
+    {
+     "id": "thin-pages",
+     "category": "content",
+     "reason": "Not measured in limited mode: page content was not readable"
+    },
+    {
+     "id": "title-uniqueness",
+     "category": "content",
+     "reason": "Not measured in limited mode: page content was not readable"
+    },
+    {
+     "id": "og-tags",
+     "category": "content",
+     "reason": "Not measured in limited mode: page content was not readable"
+    },
+    {
+     "id": "freshness-signals",
+     "category": "content",
+     "reason": "Not measured in limited mode: page content was not readable"
+    },
+    {
+     "id": "machine-contact",
+     "category": "ai",
+     "reason": "Not measured in limited mode: page content was not readable"
+    },
+    {
+     "id": "og-ai-meta",
+     "category": "ai",
+     "reason": "Not measured in limited mode: page content was not readable"
+    },
+    {
+     "id": "first-hand-proof",
+     "category": "ai",
+     "reason": "Not measured in limited mode: page content was not readable"
+    },
+    {
+     "id": "ai-slop-language",
+     "category": "ai",
+     "reason": "Not measured in limited mode: page content was not readable"
+    },
+    {
+     "id": "localbusiness-schema",
+     "category": "local",
+     "reason": "Not measured in limited mode: page content was not readable"
+    },
+    {
+     "id": "tel-link",
+     "category": "local",
+     "reason": "Not measured in limited mode: page content was not readable"
+    },
+    {
+     "id": "address-visible",
+     "category": "local",
+     "reason": "Not measured in limited mode: page content was not readable"
+    },
+    {
+     "id": "nap-consistency",
+     "category": "local",
+     "reason": "Not measured in limited mode: page content was not readable"
+    },
+    {
+     "id": "location-in-title",
+     "category": "local",
+     "reason": "Not measured in limited mode: page content was not readable"
+    },
+    {
+     "id": "map-embed",
+     "category": "local",
+     "reason": "Not measured in limited mode: page content was not readable"
+    },
+    {
+     "id": "review-signals",
+     "category": "local",
+     "reason": "Not measured in limited mode: page content was not readable"
+    },
+    {
+     "id": "hours",
+     "category": "local",
+     "reason": "Not measured in limited mode: page content was not readable"
+    },
+    {
+     "id": "ttfb",
+     "category": "performance",
+     "reason": "Not measured in limited mode: page content was not readable"
+    },
+    {
+     "id": "html-size",
+     "category": "performance",
+     "reason": "Not measured in limited mode: page content was not readable"
+    },
+    {
+     "id": "script-count",
+     "category": "performance",
+     "reason": "Not measured in limited mode: page content was not readable"
+    },
+    {
+     "id": "render-blocking",
+     "category": "performance",
+     "reason": "Not measured in limited mode: page content was not readable"
+    },
+    {
+     "id": "lazy-images",
+     "category": "performance",
+     "reason": "Not measured in limited mode: page content was not readable"
+    },
+    {
+     "id": "image-dimensions",
+     "category": "performance",
+     "reason": "Not measured in limited mode: page content was not readable"
+    },
+    {
+     "id": "perf-compression",
+     "category": "performance",
+     "reason": "Not measured in limited mode: page content was not readable"
+    },
+    {
+     "id": "cache-headers",
+     "category": "performance",
+     "reason": "Not measured in limited mode: page content was not readable"
+    }
+   ],
+   "scan_error": null,
+   "score_source": "Grand Openings auto SEO report (palmetto.json, scan date 2026-11-23) \u2014 reused, not rescanned",
+   "score_note": null,
+   "outreach_angle": "Lead gap: Bot protection challenges automated crawlers \u2014 HTTP 403: the site serves a bot challenge (cloudflare); Response status: 403; Server: cloudflare; robots.txt was not reachable either",
+   "rank": 6
+  },
+  {
+   "name": "HTeaO",
+   "city": "Burnet, TX",
+   "website": "https://www.hteao.com/",
+   "chain_likely": false,
+   "chain_signals": [],
+   "chain_note": "no chain signal from the heuristic",
+   "source": "grand-openings",
+   "go_rank": 7,
+   "tier": "scored",
+   "tier_label": "Scored",
+   "score": 67,
+   "grade": "D",
+   "limited": false,
+   "limited_reason": null,
+   "final_url": "https://hteao.com/",
+   "top_gaps": [
+    {
+     "severity": "high",
+     "title": "Homepage has no H1 heading",
+     "evidence": "Zero <h1> elements found",
+     "fix": "Add one clear H1 near the top stating your primary offer.",
+     "effort": "quick"
+    },
+    {
+     "severity": "high",
+     "title": "Slow server response (2193ms)",
+     "evidence": "Time to first byte: 2193ms",
+     "fix": "Add page caching, check your hosting plan, or move to a host/CDN with edge caching.",
+     "effort": "medium"
+    },
+    {
+     "severity": "medium",
+     "title": "1 broken internal link(s) found",
+     "evidence": "https://hteao.com/shop/ returned 403",
+     "fix": "Fix or remove the broken links listed in the evidence.",
+     "effort": "quick"
+    }
+   ],
+   "not_measured": [
+    {
+     "id": "freshness-signals",
+     "category": "content",
+     "reason": "No dates or <time> elements found on homepage"
+    },
+    {
+     "id": "review-signals",
+     "category": "local",
+     "reason": "No review markup on homepage (only add markup for real, on-page reviews)"
+    }
+   ],
+   "scan_error": null,
+   "score_source": "Grand Openings auto SEO report (hteao-burnet.json, scan date 2026-11-24) \u2014 reused, not rescanned",
+   "score_note": null,
+   "outreach_angle": "Lead gap: Homepage has no H1 heading \u2014 Zero <h1> elements found",
+   "rank": 7
+  },
+  {
+   "name": "Play It Again Sports",
+   "city": "Woodbridge, VA",
+   "website": "https://playitagainsports.com/",
+   "chain_likely": false,
+   "chain_signals": [],
+   "chain_note": "no chain signal from the heuristic",
+   "source": "grand-openings",
+   "go_rank": 8,
+   "tier": "scored",
+   "tier_label": "Scored",
+   "score": 70,
+   "grade": "C",
+   "limited": false,
+   "limited_reason": null,
+   "final_url": "https://playitagainsports.com/",
+   "top_gaps": [
+    {
+     "severity": "high",
+     "title": "No structured data found",
+     "evidence": "Zero application/ld+json blocks on the homepage",
+     "fix": "Add Organization + WebSite schema sitewide, LocalBusiness schema if you serve a local area, and FAQPage where FAQs exist.",
+     "effort": "medium"
+    },
+    {
+     "severity": "high",
+     "title": "Slow server response (1380ms)",
+     "evidence": "Time to first byte: 1380ms",
+     "fix": "Add page caching, check your hosting plan, or move to a host/CDN with edge caching.",
+     "effort": "medium"
+    },
+    {
+     "severity": "medium",
+     "title": "2 broken internal link(s) found",
+     "evidence": "https://playitagainsports.com/?setCurrencyId=1 returned an error; https://playitagainsports.com/?setCurrencyId=2 returned an error",
+     "fix": "Fix or remove the broken links listed in the evidence.",
+     "effort": "quick"
+    }
+   ],
+   "not_measured": [
+    {
+     "id": "review-signals",
+     "category": "local",
+     "reason": "No review markup on homepage (only add markup for real, on-page reviews)"
+    }
+   ],
+   "scan_error": null,
+   "score_source": "Grand Openings auto SEO report (play-it-again-sports-woodbridge.json, scan date 2026-11-24) \u2014 reused, not rescanned",
+   "score_note": null,
+   "outreach_angle": "Lead gap: No structured data found \u2014 Zero application/ld+json blocks on the homepage",
+   "rank": 8
+  },
+  {
+   "name": "Ultimate Comics",
+   "city": "Smithfield, NC",
+   "website": "http://ultimatecomics.com/",
+   "chain_likely": false,
+   "chain_signals": [],
+   "chain_note": "no chain signal from the heuristic",
+   "source": "grand-openings",
+   "go_rank": 9,
+   "tier": "scored",
+   "tier_label": "Scored",
+   "score": 72,
+   "grade": "C",
+   "limited": false,
+   "limited_reason": null,
+   "final_url": "https://ultimatecomics.com/",
+   "top_gaps": [
+    {
+     "severity": "high",
+     "title": "Homepage has no H1 heading",
+     "evidence": "Zero <h1> elements found",
+     "fix": "Add one clear H1 near the top stating your primary offer.",
+     "effort": "quick"
+    },
+    {
+     "severity": "high",
+     "title": "Slow server response (1598ms)",
+     "evidence": "Time to first byte: 1598ms",
+     "fix": "Add page caching, check your hosting plan, or move to a host/CDN with edge caching.",
+     "effort": "medium"
+    },
+    {
+     "severity": "high",
+     "title": "29 external scripts loading",
+     "evidence": "Mailchimp; jQuery (legacy); 29 total external script files",
+     "fix": "Audit your tag stack: remove tools you no longer use, consolidate overlapping ones, and load the rest deferred.",
+     "effort": "medium"
+    }
+   ],
+   "not_measured": [
+    {
+     "id": "review-signals",
+     "category": "local",
+     "reason": "No review markup on homepage (only add markup for real, on-page reviews)"
+    }
+   ],
+   "scan_error": null,
+   "score_source": "Grand Openings auto SEO report (ultimate-comics-smithfield.json, scan date 2026-11-24) \u2014 reused, not rescanned",
+   "score_note": null,
+   "outreach_angle": "Lead gap: Homepage has no H1 heading \u2014 Zero <h1> elements found",
+   "rank": 9
+  },
+  {
+   "name": "Giggle Town",
+   "city": "Cumming, GA",
+   "website": "https://giggletown.com/",
+   "chain_likely": false,
+   "chain_signals": [],
+   "chain_note": "no chain signal from the heuristic",
+   "source": "grand-openings",
+   "go_rank": 10,
+   "tier": "scored",
+   "tier_label": "Scored",
+   "score": 73,
+   "grade": "C",
+   "limited": false,
+   "limited_reason": null,
+   "final_url": "https://giggletown.com/",
+   "top_gaps": [
+    {
+     "severity": "high",
+     "title": "Slow server response (1468ms)",
+     "evidence": "Time to first byte: 1468ms",
+     "fix": "Add page caching, check your hosting plan, or move to a host/CDN with edge caching.",
+     "effort": "medium"
+    },
+    {
+     "severity": "high",
+     "title": "34 external scripts loading",
+     "evidence": "jQuery (legacy); 34 total external script files",
+     "fix": "Audit your tag stack: remove tools you no longer use, consolidate overlapping ones, and load the rest deferred.",
+     "effort": "medium"
+    },
+    {
+     "severity": "medium",
+     "title": "Title tag is too long",
+     "evidence": "Current title (151 chars): \"Home - Giggle TownAccessibility ToolsIncrease TextDecrease TextGrayscaleHigh ContrastNegative ContrastLight BackgroundLinks UnderlineReadable FontReset\"",
+     "fix": "Tighten it to under about 60 characters with the important words first.",
+     "effort": "quick"
+    }
+   ],
+   "not_measured": [
+    {
+     "id": "review-signals",
+     "category": "local",
+     "reason": "No review markup on homepage (only add markup for real, on-page reviews)"
+    }
+   ],
+   "scan_error": null,
+   "score_source": "Grand Openings auto SEO report (giggle-town-cumming.json, scan date 2026-11-24) \u2014 reused, not rescanned",
+   "score_note": null,
+   "outreach_angle": "Lead gap: Slow server response (1468ms) \u2014 Time to first byte: 1468ms",
+   "rank": 10
+  },
+  {
+   "name": "Randy's Pizza",
+   "city": "Raleigh",
+   "website": "https://randys-pizza.com",
+   "chain_likely": false,
+   "chain_signals": [],
+   "chain_note": "no chain signal from the heuristic",
+   "source": "grand-openings",
+   "go_rank": 11,
+   "tier": "scored",
+   "tier_label": "Scored",
+   "score": 77,
+   "grade": "C",
+   "limited": false,
+   "limited_reason": null,
+   "final_url": "https://randys-pizza.com",
+   "top_gaps": [
+    {
+     "severity": "high",
+     "title": "Slow server response (1501ms)",
+     "evidence": "Time to first byte: 1501ms",
+     "fix": "Add page caching, check your hosting plan, or move to a host/CDN with edge caching.",
+     "effort": "medium"
+    },
+    {
+     "severity": "medium",
+     "title": "Minimal structured data",
+     "evidence": "JSON-LD types present: Organization, Restaurant",
+     "fix": "Add Organization + WebSite schema sitewide, LocalBusiness schema if you serve a local area, and FAQPage where FAQs exist.",
+     "effort": "medium"
+    },
+    {
+     "severity": "medium",
+     "title": "Few question-shaped headings",
+     "evidence": "0 question-form H2/H3 found on homepage",
+     "fix": "Add an FAQ or Q&A section: real customer questions as headings, 2-4 sentence answers underneath.",
+     "effort": "medium"
+    }
+   ],
+   "not_measured": [
+    {
+     "id": "review-signals",
+     "category": "local",
+     "reason": "No review markup on homepage (only add markup for real, on-page reviews)"
+    }
+   ],
+   "scan_error": null,
+   "score_source": "Grand Openings auto SEO report (randys.json, scan date 2026-11-23) \u2014 reused, not rescanned",
+   "score_note": null,
+   "outreach_angle": "Lead gap: Slow server response (1501ms) \u2014 Time to first byte: 1501ms",
+   "rank": 11
+  },
+  {
+   "name": "Aloha Aesthetics & Wellness",
+   "city": "Winter Park, FL",
+   "website": "https://www.alohaaestheticsfl.com/",
+   "chain_likely": false,
+   "chain_signals": [],
+   "chain_note": "no chain signal from the heuristic",
+   "source": "grand-openings",
+   "go_rank": 12,
+   "tier": "scored",
+   "tier_label": "Scored",
+   "score": 78,
+   "grade": "C",
+   "limited": false,
+   "limited_reason": null,
+   "final_url": "https://www.alohaaestheticsfl.com/",
+   "top_gaps": [
+    {
+     "severity": "high",
+     "title": "Slow server response (998ms)",
+     "evidence": "Time to first byte: 998ms",
+     "fix": "Add page caching, check your hosting plan, or move to a host/CDN with edge caching.",
+     "effort": "medium"
+    },
+    {
+     "severity": "medium",
+     "title": "Title tag is too long",
+     "evidence": "Current title (68 chars): \"Medical Spa & Skin Care Clinic In Winter Park, FL | Aloha Aesthetics\"",
+     "fix": "Tighten it to under about 60 characters with the important words first.",
+     "effort": "quick"
+    },
+    {
+     "severity": "medium",
+     "title": "67 images missing alt text",
+     "evidence": "0 of 67 images have alt text (0%); 6afa8da33620ca65cdfe8297_aloha-b-logo.png; 681e15cbb4e1152fbd39c02f_d6ab8068fc2f3a7a6313d9e59456eaac1e8; 681e15cbcbb0291adbf883e1_ad98216fc57568a2bae04055d4db8d26f6e",
+     "fix": "Describe each meaningful image in a short alt attribute (what it shows, in context).",
+     "effort": "quick"
+    }
+   ],
+   "not_measured": [
+    {
+     "id": "review-signals",
+     "category": "local",
+     "reason": "No review markup on homepage (only add markup for real, on-page reviews)"
+    }
+   ],
+   "scan_error": null,
+   "score_source": "Grand Openings auto SEO report (aloha-aesthetics-winter-park.json, scan date 2026-11-24) \u2014 reused, not rescanned",
+   "score_note": null,
+   "outreach_angle": "Lead gap: Slow server response (998ms) \u2014 Time to first byte: 998ms",
+   "rank": 12
+  },
+  {
+   "name": "Phase Three Brewing Company",
+   "city": "Chicago, IL",
+   "website": "https://www.phasethreebrewing.com/chicago",
+   "chain_likely": false,
+   "chain_signals": [],
+   "chain_note": "no chain signal from the heuristic",
+   "source": "grand-openings",
+   "go_rank": 13,
+   "tier": "scored",
+   "tier_label": "Scored",
+   "score": 78,
+   "grade": "C",
+   "limited": false,
+   "limited_reason": null,
+   "final_url": "https://www.phasethreebrewing.com/chicago",
+   "top_gaps": [
+    {
+     "severity": "high",
+     "title": "Slow server response (1504ms)",
+     "evidence": "Time to first byte: 1504ms",
+     "fix": "Add page caching, check your hosting plan, or move to a host/CDN with edge caching.",
+     "effort": "medium"
+    },
+    {
+     "severity": "medium",
+     "title": "Homepage has no meta description",
+     "evidence": "<meta name=\"description\"> is missing",
+     "fix": "Write a 140-160 character description with your main service, area, and a reason to click.",
+     "effort": "quick"
+    },
+    {
+     "severity": "medium",
+     "title": "Very few internal links",
+     "evidence": "1 internal links found on the homepage",
+     "fix": "Link prominently to your main service pages, location pages, and contact page from the homepage.",
+     "effort": "medium"
+    }
+   ],
+   "not_measured": [
+    {
+     "id": "freshness-signals",
+     "category": "content",
+     "reason": "No dates or <time> elements found on homepage"
+    },
+    {
+     "id": "first-hand-proof",
+     "category": "ai",
+     "reason": "Not enough homepage text to evaluate"
+    },
+    {
+     "id": "nap-consistency",
+     "category": "local",
+     "reason": "No contact/about page found in navigation sample"
+    },
+    {
+     "id": "review-signals",
+     "category": "local",
+     "reason": "No review markup on homepage (only add markup for real, on-page reviews)"
+    }
+   ],
+   "scan_error": null,
+   "score_source": "Grand Openings auto SEO report (phase-three-chicago.json, scan date 2026-11-24) \u2014 reused, not rescanned",
+   "score_note": null,
+   "outreach_angle": "Lead gap: Slow server response (1504ms) \u2014 Time to first byte: 1504ms",
+   "rank": 13
+  },
+  {
+   "name": "JP Notary",
+   "city": "Raleigh area",
+   "website": "http://jpnotaryservicesnc.com/",
+   "chain_likely": false,
+   "chain_signals": [],
+   "chain_note": "no chain signal from the heuristic",
+   "source": "grand-openings",
+   "go_rank": 14,
+   "tier": "scored",
+   "tier_label": "Scored",
+   "score": 81,
+   "grade": "B",
+   "limited": false,
+   "limited_reason": null,
+   "final_url": "https://jpnotaryservice.app/",
+   "top_gaps": [
+    {
+     "severity": "high",
+     "title": "Slow server response (2162ms)",
+     "evidence": "Time to first byte: 2162ms",
+     "fix": "Add page caching, check your hosting plan, or move to a host/CDN with edge caching.",
+     "effort": "medium"
+    },
+    {
+     "severity": "medium",
+     "title": "Minimal structured data",
+     "evidence": "JSON-LD types present: Organization, WebSite",
+     "fix": "Add Organization + WebSite schema sitewide, LocalBusiness schema if you serve a local area, and FAQPage where FAQs exist.",
+     "effort": "medium"
+    },
+    {
+     "severity": "medium",
+     "title": "Few question-shaped headings",
+     "evidence": "0 question-form H2/H3 found on homepage",
+     "fix": "Add an FAQ or Q&A section: real customer questions as headings, 2-4 sentence answers underneath.",
+     "effort": "medium"
+    }
+   ],
+   "not_measured": [
+    {
+     "id": "alt-coverage",
+     "category": "content",
+     "reason": "No images found"
+    },
+    {
+     "id": "freshness-signals",
+     "category": "content",
+     "reason": "No dates or <time> elements found on homepage"
+    },
+    {
+     "id": "review-signals",
+     "category": "local",
+     "reason": "No review markup on homepage (only add markup for real, on-page reviews)"
+    },
+    {
+     "id": "lazy-images",
+     "category": "performance",
+     "reason": "No images"
+    },
+    {
+     "id": "image-dimensions",
+     "category": "performance",
+     "reason": "0 of 0 images missing width/height"
+    }
+   ],
+   "scan_error": null,
+   "score_source": "Grand Openings auto SEO report (jpnotary.json, scan date 2026-11-23) \u2014 reused, not rescanned",
+   "score_note": null,
+   "outreach_angle": "Lead gap: Slow server response (2162ms) \u2014 Time to first byte: 2162ms",
+   "rank": 14
+  },
+  {
+   "name": "Joe I. Zaid & Associates",
+   "city": "Pasadena, TX",
+   "website": "https://joezaid.com/",
+   "chain_likely": false,
+   "chain_signals": [],
+   "chain_note": "no chain signal from the heuristic",
+   "source": "grand-openings",
+   "go_rank": 15,
+   "tier": "scored",
+   "tier_label": "Scored",
+   "score": 86,
+   "grade": "B",
+   "limited": false,
+   "limited_reason": null,
+   "final_url": "https://joezaid.com/",
+   "top_gaps": [
+    {
+     "severity": "high",
+     "title": "Slow server response (1312ms)",
+     "evidence": "Time to first byte: 1312ms",
+     "fix": "Add page caching, check your hosting plan, or move to a host/CDN with edge caching.",
+     "effort": "medium"
+    },
+    {
+     "severity": "medium",
+     "title": "No first-hand proof on the homepage",
+     "evidence": "3341 words of content with zero proof signals",
+     "fix": "Add one concrete, verifiable claim in the first two sentences (a test result, a customer number, a price delta with a real figure) and stack 3-4 proof types across the page: benchmarks, customer outcomes, aggregate numbers, author attribution.",
+     "effort": "medium"
+    },
+    {
+     "severity": "medium",
+     "title": "Target location missing from homepage title",
+     "evidence": "Title: \"Houston Personal Injury Attorneys | Joe I. Zaid & Associates\"; Provided location: Pasadena",
+     "fix": "Work your city or service area into the homepage title naturally.",
+     "effort": "quick"
+    }
+   ],
+   "not_measured": [],
+   "scan_error": null,
+   "score_source": "Grand Openings auto SEO report (joe-zaid-pasadena.json, scan date 2026-11-24) \u2014 reused, not rescanned",
+   "score_note": null,
+   "outreach_angle": "Lead gap: Slow server response (1312ms) \u2014 Time to first byte: 1312ms",
+   "rank": 15
+  },
+  {
+   "name": "Knightdale Pawn",
+   "city": "Knightdale",
+   "website": "http://www.knightdalepawn.com/",
+   "chain_likely": false,
+   "chain_signals": [],
+   "chain_note": "no chain signal from the heuristic",
+   "source": "grand-openings",
+   "go_rank": 16,
+   "tier": "scored",
+   "tier_label": "Scored",
+   "score": 87,
+   "grade": "B",
+   "limited": false,
+   "limited_reason": null,
+   "final_url": "https://knightdalepawn.com/",
+   "top_gaps": [
+    {
+     "severity": "high",
+     "title": "Slow server response (3144ms)",
+     "evidence": "Time to first byte: 3144ms",
+     "fix": "Add page caching, check your hosting plan, or move to a host/CDN with edge caching.",
+     "effort": "medium"
+    },
+    {
+     "severity": "medium",
+     "title": "Homepage has very little text",
+     "evidence": "208 words of visible text found",
+     "fix": "Add the content customers actually search for: services, areas served, proof, FAQs.",
+     "effort": "medium"
+    },
+    {
+     "severity": "medium",
+     "title": "3 of 3 sampled pages are thin",
+     "evidence": "https://knightdalepawn.com/about/ (292 words); https://knightdalepawn.com/contact/ (73 words); https://knightdalepawn.com/deals/ (175 words)",
+     "fix": "Either expand these pages with genuinely useful content or consolidate/redirect them.",
+     "effort": "medium"
+    }
+   ],
+   "not_measured": [
+    {
+     "id": "freshness-signals",
+     "category": "content",
+     "reason": "No dates or <time> elements found on homepage"
+    },
+    {
+     "id": "review-signals",
+     "category": "local",
+     "reason": "No review markup on homepage (only add markup for real, on-page reviews)"
+    }
+   ],
+   "scan_error": null,
+   "score_source": "Grand Openings auto SEO report (knightdale.json, scan date 2026-11-23) \u2014 reused, not rescanned",
+   "score_note": null,
+   "outreach_angle": "Lead gap: Slow server response (3144ms) \u2014 Time to first byte: 3144ms",
+   "rank": 16
+  }
+ ]
+}

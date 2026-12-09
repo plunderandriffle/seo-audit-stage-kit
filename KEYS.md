@@ -1,0 +1,13 @@
+# KEYS — SEO Audit Stage (names and routes only, NEVER values)
+
+Every value enters only through the new owner's own secure entry / connect flow — never chat, never a file, never inside the Space. The Space holds no keys; the owner's agent executes through its own connectors via queue + write-back.
+
+| Registry # | Service | Required? | Used for in THIS Space | Where the owner gets their own | Start cost | Verification |
+|---|---|---|---|---|---|---|
+| 1 | Muse account + Plunder & Riffle (P&R) MCP key / bridge | Required | The engine / executor bridge: audit generation is a P&R call on the user's already-saved BYOK / P&R key (1 credit per audit call, charged at claim, auto-refunded on failure; never a house key), plus the gateway action surface | Join via Whop (Plunder & Riffle) -> connect in their Muse app -> key issued to their member account | 100 free credits/mo; packs $0.01/credit (house record, Unverified today) | `list_my_offers` returns their saved links |
+| 7 | Exa API key | Required | The scanner's search + fetch lane (web search and page fetch for the seo-gaps scan; also the research fallback when a site blocks the scanner fetch) | exa.ai -> sign up -> API keys | Free tier to start (house record, Unverified today) | One search returns results |
+| 17 | Google Places API key | Required | Business enrichment and Finder niche search: name, address, phone, rating + review count, categories, hours, place_id, Google profile link — anything Places does not return is stored null and shown "not measured", never invented | Google Cloud Console -> enable Places API -> create key | Google billing required; quota varies (house record, Unverified today) | One place lookup returns details |
+| 6 | Starimg (AI STAR) account key | Optional | House LLM lane for executor drafting / wording work (e.g. the per-audit soft-close line) where the executor uses it | ai.starimg.ru -> account -> issue a key | ~$28 / 250M tokens (house figure, Unverified today) | One chat completion returns |
+| 2 | Fish Audio API key | Required only for the performed video-review lane | The performed video-review lane only — the audit lane runs without it. (House rule for the lane itself: performed on-camera speech is the presenter's native performed voice, never a Fish dub over performed takes; Fish rows in house kits serve narration lanes where no mouth is visible.) | fish.audio -> sign up -> API key in developer/API settings | Free account to start; usage-based after (house record, Unverified today) | One TTS call with a locked reference_id returns audio |
+
+Rows NOT used by this Space are not listed.

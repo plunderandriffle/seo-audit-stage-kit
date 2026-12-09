@@ -1,0 +1,138 @@
+{
+  "kit": "seo-audit-stage-kit",
+  "version": "1.0.0",
+  "files": {
+    "BUILD-PROMPT.md": {
+      "sha256": "ca68951f5a7afe794d5090fd5f2e7201bf378906cff77778f4a065f1ac91d6f9",
+      "bytes": 8768
+    },
+    "EXECUTOR.md": {
+      "sha256": "ab29d47f330c8ec8da8c31ca821cbbfe3ad1fe98d6850ef4bdd35b377f491779",
+      "bytes": 2945
+    },
+    "KEYS.md": {
+      "sha256": "4a27c6934e3fbbcfcee15c5e11be44e77e658b0ab44ea28ad03f3c7ea1686faa",
+      "bytes": 2620
+    },
+    "README.md": {
+      "sha256": "4a581adf6c5296bdb4bcdd48a9a7b96ec07a396e07bac314466a21a82f372600",
+      "bytes": 2801
+    },
+    "SCHEMA.md": {
+      "sha256": "250b2ed74ec3c21d8c5f78f0a6ceafda77ce507f0380fd27089296566722bb2f",
+      "bytes": 6949
+    },
+    "screenshots/README.md": {
+      "sha256": "50239bd776fc1a89873a154efd79e3e6c4fae646c4438205f47ae8db9cf4d380",
+      "bytes": 334
+    },
+    "skills/design-engine/SKILL.md": {
+      "sha256": "815adf5b1b07629a49189db38f6b05864298f846c879a326eca70f8049943fdd",
+      "bytes": 4215
+    },
+    "skills/gpt-researcher/SKILL.md": {
+      "sha256": "c56bcfa461b9354e27fb283ab80603fd46835f412b11d280b6fa56baeed1e171",
+      "bytes": 8664
+    },
+    "skills/plunder-and-riffle/SKILL.md": {
+      "sha256": "e3b8dd1e69a93952bff0b436ae6ce84128ee03238650f444070a263dee946cde",
+      "bytes": 8890
+    },
+    "skills/replicate-space/SKILL.md": {
+      "sha256": "b9f43d86d52c4505a426dd56856964d4da37cccad9e2a2367f4b453123ff1746",
+      "bytes": 15283
+    },
+    "skills/replicate-space/skill.yaml": {
+      "sha256": "ee1d4f4eca74ef6c3a0faf12d9203e8a09e7644fc8b366b6857348b738f3ba79",
+      "bytes": 282
+    },
+    "skills/seo-gaps/.gitignore": {
+      "sha256": "32dae3052f331ee34d628ef535709b301259a45df7c7522c4d35dcf49873f00b",
+      "bytes": 13
+    },
+    "skills/seo-gaps/SKILL.md": {
+      "sha256": "3779775b6532094784842cbf83f3a5ac4425446cf726a165253648148e844a28",
+      "bytes": 19949
+    },
+    "skills/seo-gaps/scripts/__pycache__/seo_gap_scan.cpython-312.pyc": {
+      "sha256": "43cd0882a642133080438582ad634de73624e873e5c12502749ad72bff5e54c7",
+      "bytes": 124689
+    },
+    "skills/seo-gaps/scripts/retest_contract.py": {
+      "sha256": "ccf2183b6890357b020e97683e44ff70126d1dffcbe0e9ebad8ddc3acce751d5",
+      "bytes": 4338
+    },
+    "skills/seo-gaps/scripts/retest_diff.py": {
+      "sha256": "b841055728ccc60a17f0b0491e9170981d10a851c88f042a20e05a7ed6fbd300",
+      "bytes": 1984
+    },
+    "skills/seo-gaps/scripts/seo_gap_scan.py": {
+      "sha256": "4eed8cf4250a35bedbb56d8d1cfc139aec3506d5d4001a5055a23174bcd06fd7",
+      "bytes": 111275
+    },
+    "skills/seo-gaps/skill.yaml": {
+      "sha256": "fccce8a8292ad1b9428dc7dec3c39dbfdf0c875bb88d37d82b4b97b1fe1f17d9",
+      "bytes": 476
+    },
+    "skills/seo-prospect-finder/SKILL.md": {
+      "sha256": "1b7f6a10b1a234bf6753b51f716a86d12e92da4fae347bfb4e0e1f60155e303f",
+      "bytes": 8459
+    },
+    "skills/seo-prospect-finder/examples/README.md": {
+      "sha256": "bae7dbda811289cd054047a70ae3497af465da52b43a121010252ab6d860d717",
+      "bytes": 3777
+    },
+    "skills/seo-prospect-finder/examples/grand-openings-import-prospect-sheet-input.json": {
+      "sha256": "d34cf1efa12761b7df9b19af5cc54f4cb7b0f1219116e30763a19111df6ca9dc",
+      "bytes": 1614
+    },
+    "skills/seo-prospect-finder/examples/grand-openings-import-prospect-sheet.json": {
+      "sha256": "1e205a712e5c64eda1b7731aff29ae00e79df0200ff4156d58caf7bc184c178b",
+      "bytes": 39838
+    },
+    "skills/seo-prospect-finder/examples/grand-openings-import-prospect-sheet.md": {
+      "sha256": "6f87371e5b1b6f26ab4516a68b43f6d625f0e693f30aed0a275c156998e5b266",
+      "bytes": 16973
+    },
+    "skills/seo-prospect-finder/examples/test-prospect-sheet.json": {
+      "sha256": "7d0c37d88fbd9c401057297b62fd2dc5f1c01a9daf2ec1e46b61fc8123fc58b1",
+      "bytes": 15288
+    },
+    "skills/seo-prospect-finder/examples/test-prospect-sheet.md": {
+      "sha256": "08d57e1be9ac0a0d3fb7ac5aaded2567538f53b786a44302705344c4a5458457",
+      "bytes": 7483
+    },
+    "skills/seo-prospect-finder/examples/test-prospects.csv": {
+      "sha256": "c2e63c967f01b1a4d939eae6db9bc39753a5cc3f28e5d5b540eaf82b988f06fa",
+      "bytes": 430
+    },
+    "skills/seo-prospect-finder/scripts/__pycache__/grand_openings_import.cpython-312.pyc": {
+      "sha256": "a07ffc37bbe60d2d367ae3ee727dad526e129b1332e2eec50d06a3d2d6bc884a",
+      "bytes": 24348
+    },
+    "skills/seo-prospect-finder/scripts/__pycache__/seo_prospect_finder.cpython-312.pyc": {
+      "sha256": "e4d0eca498d542cf5333462d7163aa08fe981de29f641e7dd6cb770a9bcb4369",
+      "bytes": 20805
+    },
+    "skills/seo-prospect-finder/scripts/grand_openings_import.py": {
+      "sha256": "237ee4047221165f3b7e6ac9c1a03510d1b01c66e3aa21ac7bffa83a85be49cd",
+      "bytes": 20443
+    },
+    "skills/seo-prospect-finder/scripts/seo_prospect_finder.py": {
+      "sha256": "2539d77c462ed565bcc292bfbf1a8beaf68fb2d8dd2657034be3b36c72a0b0b0",
+      "bytes": 16384
+    },
+    "skills/space_build_brief/.write-lock": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "skills/space_build_brief/SKILL.md": {
+      "sha256": "43d3ed99c23cf23f05692287b94dc5a3e67c9b2f1b75df654dd27bebc8a905ab",
+      "bytes": 4462
+    },
+    "skills/space_build_brief/skill.yaml": {
+      "sha256": "c0bcc18a2340b24c3881ed4bcbc28a75f579d8508754757105231c9c66257c1b",
+      "bytes": 2032
+    }
+  }
+}

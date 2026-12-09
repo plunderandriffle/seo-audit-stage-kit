@@ -1,0 +1,34 @@
+# SCHEMA — SEO Audit Stage
+
+## Tables (structure only — no owner rows travel with the kit)
+From the Space's real schema (`server/src/schema.ts`):
+
+- `businesses` — id, input (the ONE typed input: "Business Name, City" or a website URL), name, city, trade, website, address, phone, rating, reviewCount, categories (JSON array), hours (JSON), photoCount, gbpSignals (JSON), enrichmentStatus (`pending` | `enriched` | `not_found`), placeId, googleProfileUrl, outreachAccounts (JSON: email, emailSource, instagram, instagramUrl, facebook, facebookUrl, contactUrl, ownerName, ownerConfidence — published sources only, email never guessed), isChain, isDemo, createdAt, updatedAt.
+- `audits` — id, businessId, jobId, status (`queued` | `running` | `done` | `failed` | `no_website`), score, grade, categoryScores (JSON: technical, content, aiReadiness, local, performance, 0–100), checksSummary (JSON: passed, warned, failed, measured), findings (JSON array, factory format), limited, notMeasured (JSON array of {id, reason}), fixPrompt, softCloseLine, chatgptBaseline (JSON), shareUrl, sharedAt, expertPdfUrl, expertPdfAt, expertPdfSizeBytes, expertPdfMode (`solo` | `with_video`), expertPdfSoloUrl, expertPdfSoloSizeBytes, expertPdfSoloAt, creditStatus (`none` | `charged` | `refunded` — the BYOK 1-credit lifecycle: charged at claim, auto-refunded on failure), prevScore, error, createdAt, completedAt.
+- `claim_checklists` — id, businessId (unique), steps (JSON array of Track B findability steps with statuses), claimStatus (`not_claimed` | `claim_started` | `claimed_verified`), claimNote, serviceStatus (`not_offered` | `offered` | `accepted` | `in_progress` | `complete`), baselinePrompts (JSON), updatedAt.
+- `jobs` — id, kind (`audit` | `soft_close` | `replication_kit` | `finder` | `outreach_draft` | `outreach_send` | `find_accounts` | `video_review` | `report_share` | `expert_report`), businessId, auditId, finderRunId, outreachDraftId, payload (JSON), status (`queued` | `claimed` | `done` | `failed`), error, createdAt, claimedAt, completedAt.
+- `finder_runs` — id, query, niche, city, status (`queued` | `running` | `done` | `failed`), countFound, countAudited, jobId, error, createdAt, completedAt.
+- `finder_results` — id, runId, businessId, rank, tier, hasWebsite, auditId, createdAt. Ranking: Tier 0 (no website — stub audit labeled "No website — not scanned", NO invented score) first, then lowest score, independents before chains on ties.
+- `outreach_drafts` — id, businessId, auditId, finderRunId, channel (`email` | `instagram_dm` | `facebook_dm`), subject, body, opener, evidence (verbatim measured finding), status (`draft` | `approved` | `sent` | `skipped` | `failed`), destination, sentAt, failureReason, isFollowUp, parentDraftId, createdAt, updatedAt. Drafts NEVER auto-send: a send exists only as an `outreach_send` job created by the owner's Approve & Send tap (or Approve All for a run).
+- `video_reviews` — id, auditId, businessId, jobId, character (`joe` | `college_kid` | `btc_barry` | `super_muse`), status (`queued` | `rendering` | `done` | `failed`), videoUrl (executor-recorded public MP4 URL, null until done — never invented), script (the exact performed script), error, createdAt, completedAt.
+- `replication` — id, manifest (JSON replication manifest for THIS Space: skills + key rows, names only), kit (JSON recorded by the executor), updatedAt. This is the Space's stored-manifest table as built; see the replication tables section below.
+
+## Replication tables (every replicated Space carries these)
+- `replication_manifest` — the stored replication manifest (single row): spaceSlug, spaceName, skillsCore, skillsSupporting (each with fallback), keys (registry rows, names only), actions, schemaSummary, crons, executor note, buildPrompt (the kit BUILD-PROMPT verbatim), privateDataExcluded=true.
+- `replication_kits` — id, status (`queued` | `assembling` | `done` | `failed`), kitPageUrl (https only, nullable), createdAt, completedAt. Queue is deduped: a second queue call while one is queued/assembling returns the same job.
+
+In this Space as built, the manifest + kit record live in the single `replication` table above; a rebuild carries the same manifest/kit data under the standard replication-table pattern.
+
+## Actions — in-Space full list (from the Space's stored manifest)
+`queueAudit` · `queueFinderSearch` · `recordFinderResults` · `queueFindAccounts` · `recordOutreachAccounts` · `queueOutreachDraft` · `recordOutreachDraft` · `updateOutreachDraft` · `approveOutreachDraft` · `skipOutreachDraft` · `approveAllOutreachForRun` · `recordOutreachSendResult` · `getFinderData` · `getOutreachData` · `claimNextJob` · `recordAuditResult` · `recordJobFailure` · `generateFixPrompt` · `queueSoftClose` · `recordSoftClose` · `updateClaimStep` · `updateClaimStatus` · `updateClaimService` · `saveBaselinePrompts` · `correctBusiness` · `queueReplicationKit` · `recordReplicationKit` · `completeReplicationKit` · `queueVideoReview` · `recordVideoReview` · `correctVideoReview` · `getVideoReviews` · `queueReportShare` · `recordReportShare` · `completeReportShare` · `correctAuditShareUrl` · `queueExpertReport` · `recordExpertReport` · `completeExpertReport` · `correctExpertReport` · `drainExecutorQueue` · `recordExecutorRun` · `seedDemoAudit`
+
+Replication actions in that list: `getReplicationManifest` is served from the stored manifest in the `replication` row; `queueReplicationKit` · `recordReplicationKit` · `completeReplicationKit` are the kit queue + write-back actions as built in this Space.
+
+## Actions — gateway subset (P&R MCP directory entry, entitlement: free)
+These 5 are the gateway-visible subset of the action surface above:
+
+- `queue_audit` — input: `input` (string, required — one input: a business name + city, e.g. "Angus Barn, Raleigh", or a website URL). Price: 1 credit on the caller's own saved key, refunded on failure.
+- `get_audit` — input: `auditId` (string, required). Free. Reads back one finished audit in full: score, grade, measured findings, business enrichment, and the ChatGPT Claim checklist.
+- `queue_video_review` — inputs: exactly ONE of `auditId` (a finished audit) or `input` (a website URL, or a business name + city — the executor runs a NEW audit first, then queues the review from it), plus optional `character` (`joe` | `college_kid` | `btc_barry` | `super_muse`; omit for Super Muse, the gateway default). Price: 1 credit, refunded on failure (a fresh audit on the input path is metered like every audit, 1 credit).
+- `get_video_reviews` — no inputs. Free. Lists every video review, newest first, each with its business and audit score.
+- `generate_fix_prompt` — input: `auditId` (string, required). Free. Builds the copy-ready agent fix prompt for one finished audit from its stored findings (deterministic — no model call) and saves it on the audit.
