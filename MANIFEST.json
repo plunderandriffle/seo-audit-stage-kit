@@ -54,9 +54,9 @@
       "sha256": "3779775b6532094784842cbf83f3a5ac4425446cf726a165253648148e844a28",
       "bytes": 19949
     },
-    "skills/seo-gaps/scripts/__pycache__/seo_gap_scan.cpython-312.pyc": {
-      "sha256": "43cd0882a642133080438582ad634de73624e873e5c12502749ad72bff5e54c7",
-      "bytes": 124689
+    "skills/seo-gaps/skill.yaml": {
+      "sha256": "fccce8a8292ad1b9428dc7dec3c39dbfdf0c875bb88d37d82b4b97b1fe1f17d9",
+      "bytes": 476
     },
     "skills/seo-gaps/scripts/retest_contract.py": {
       "sha256": "ccf2183b6890357b020e97683e44ff70126d1dffcbe0e9ebad8ddc3acce751d5",
@@ -69,10 +69,6 @@
     "skills/seo-gaps/scripts/seo_gap_scan.py": {
       "sha256": "4eed8cf4250a35bedbb56d8d1cfc139aec3506d5d4001a5055a23174bcd06fd7",
       "bytes": 111275
-    },
-    "skills/seo-gaps/skill.yaml": {
-      "sha256": "fccce8a8292ad1b9428dc7dec3c39dbfdf0c875bb88d37d82b4b97b1fe1f17d9",
-      "bytes": 476
     },
     "skills/seo-prospect-finder/SKILL.md": {
       "sha256": "1b7f6a10b1a234bf6753b51f716a86d12e92da4fae347bfb4e0e1f60155e303f",
@@ -105,14 +101,6 @@
     "skills/seo-prospect-finder/examples/test-prospects.csv": {
       "sha256": "c2e63c967f01b1a4d939eae6db9bc39753a5cc3f28e5d5b540eaf82b988f06fa",
       "bytes": 430
-    },
-    "skills/seo-prospect-finder/scripts/__pycache__/grand_openings_import.cpython-312.pyc": {
-      "sha256": "a07ffc37bbe60d2d367ae3ee727dad526e129b1332e2eec50d06a3d2d6bc884a",
-      "bytes": 24348
-    },
-    "skills/seo-prospect-finder/scripts/__pycache__/seo_prospect_finder.cpython-312.pyc": {
-      "sha256": "e4d0eca498d542cf5333462d7163aa08fe981de29f641e7dd6cb770a9bcb4369",
-      "bytes": 20805
     },
     "skills/seo-prospect-finder/scripts/grand_openings_import.py": {
       "sha256": "237ee4047221165f3b7e6ac9c1a03510d1b01c66e3aa21ac7bffa83a85be49cd",
