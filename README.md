@@ -1,5 +1,7 @@
 # SEO Audit Stage — Replication Kit v1.0.0
 
+> **Receiving Muse — view `screenshots/` FIRST** (captions in `screenshots/README.md`) before building, and match your build to those real captures: layout, tabs/flows, states, and mobile shape. The screenshots are the visual spec; the text files are the functional spec.
+
 Rebuilds the **SEO Audit Stage** Space in a new owner's Muse, on their own keys, with no private data from the original.
 
 **What the Space does:** run a real SEO audit on any local business from ONE input — a business name + city, or a website URL — and read back the measured findings: score, grade, the gaps that cost them customers, and Google Places enrichment. The scan is the seo-gaps factory scan (50 checks — Technical 14 / Content 11 / AI Readiness 9 / Local 8 / Performance 8; findings in factory format with severity, measured evidence, why-it-matters, fix, and effort; a closing "What this scan can't see" note). From a finished audit you can also build the copy-ready agent fix prompt (deterministic, assembled from the stored findings — no model call) and queue a performed video review of the findings: a picked presenter (Jobless Joe / The College Kid / BTC Barry / Super Muse) performs the review on camera from the audit's measured findings only. The Space also carries the wider lanes recorded in its data plan: Stage presentation view, a fresh soft-close line per audit, the link-centric ChatGPT Claim checklist, a Library of past audits, Finder (niche + city prospect search via Google Places), account finder, and approval-gated outreach drafts — drafts never auto-send.
@@ -8,4 +10,4 @@ Rebuilds the **SEO Audit Stage** Space in a new owner's Muse, on their own keys,
 
 Files: README.md (this) · BUILD-PROMPT.md (paste-ready, Onboarding Audit first) · KEYS.md · SCHEMA.md · EXECUTOR.md · skills/ (5 bundled core skills + 2 bundled supporting skills) · screenshots/README.md · MANIFEST.json
 
-Status / honesty: kit assembled 2026-12-09. Screenshots are NOT in v1.0.0 — owed before any kit publication (see `screenshots/README.md`). No git repo, kit page, Whop product, or public share has been created by this kit — those are separate owner-approved steps after an independent Second Check. Prices in KEYS.md are house records, labeled Unverified where not re-checked today.
+Status / honesty: kit assembled 2026-12-09. Real screenshots landed 2026-12-11 (`screenshots/01-home.png`, `screenshots/03-mobile-home.png`; captions and privacy crop noted in `screenshots/README.md`). No git repo, kit page, Whop product, or public share has been created by this kit — those are separate owner-approved steps after an independent Second Check. Prices in KEYS.md are house records, labeled Unverified where not re-checked today.

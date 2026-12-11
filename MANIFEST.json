@@ -3,8 +3,8 @@
   "version": "1.0.0",
   "files": {
     "BUILD-PROMPT.md": {
-      "sha256": "ca68951f5a7afe794d5090fd5f2e7201bf378906cff77778f4a065f1ac91d6f9",
-      "bytes": 8768
+      "sha256": "f4c6b8076cb07d1c4dba7e67ad48b8864a04de1b8bbf59bcadd5a84525809b4f",
+      "bytes": 9043
     },
     "EXECUTOR.md": {
       "sha256": "ab29d47f330c8ec8da8c31ca821cbbfe3ad1fe98d6850ef4bdd35b377f491779",
@@ -15,16 +15,24 @@
       "bytes": 2620
     },
     "README.md": {
-      "sha256": "4a581adf6c5296bdb4bcdd48a9a7b96ec07a396e07bac314466a21a82f372600",
-      "bytes": 2801
+      "sha256": "bdaa007ec030e06051c0cf887fdf28acce9de447d248668fe70099ecfa4a3eda",
+      "bytes": 3137
     },
     "SCHEMA.md": {
       "sha256": "250b2ed74ec3c21d8c5f78f0a6ceafda77ce507f0380fd27089296566722bb2f",
       "bytes": 6949
     },
+    "screenshots/01-home.png": {
+      "sha256": "7bb7bda8ae4e2948288c613d74cf9649dc4a7d0c701a7508be3c8c3ec04e7706",
+      "bytes": 88685
+    },
+    "screenshots/03-mobile-home.png": {
+      "sha256": "04a848774faff463f670f16bd1354df67969066c972ca00796854c90d45b077a",
+      "bytes": 308748
+    },
     "screenshots/README.md": {
-      "sha256": "50239bd776fc1a89873a154efd79e3e6c4fae646c4438205f47ae8db9cf4d380",
-      "bytes": 334
+      "sha256": "b726fdb58ac241a723957112b60ad1942648c96e1313d76a7028eac791ba449d",
+      "bytes": 1169
     },
     "skills/design-engine/SKILL.md": {
       "sha256": "815adf5b1b07629a49189db38f6b05864298f846c879a326eca70f8049943fdd",
@@ -54,10 +62,6 @@
       "sha256": "3779775b6532094784842cbf83f3a5ac4425446cf726a165253648148e844a28",
       "bytes": 19949
     },
-    "skills/seo-gaps/skill.yaml": {
-      "sha256": "fccce8a8292ad1b9428dc7dec3c39dbfdf0c875bb88d37d82b4b97b1fe1f17d9",
-      "bytes": 476
-    },
     "skills/seo-gaps/scripts/retest_contract.py": {
       "sha256": "ccf2183b6890357b020e97683e44ff70126d1dffcbe0e9ebad8ddc3acce751d5",
       "bytes": 4338
@@ -69,6 +73,10 @@
     "skills/seo-gaps/scripts/seo_gap_scan.py": {
       "sha256": "4eed8cf4250a35bedbb56d8d1cfc139aec3506d5d4001a5055a23174bcd06fd7",
       "bytes": 111275
+    },
+    "skills/seo-gaps/skill.yaml": {
+      "sha256": "fccce8a8292ad1b9428dc7dec3c39dbfdf0c875bb88d37d82b4b97b1fe1f17d9",
+      "bytes": 476
     },
     "skills/seo-prospect-finder/SKILL.md": {
       "sha256": "1b7f6a10b1a234bf6753b51f716a86d12e92da4fae347bfb4e0e1f60155e303f",

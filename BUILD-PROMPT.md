@@ -1,5 +1,7 @@
 # BUILD-PROMPT — SEO Audit Stage
 
+> **Receiving Muse — view `screenshots/` FIRST** (captions in `screenshots/README.md`) before building, and match your build to those real captures: layout, tabs/flows, states, and mobile shape. The screenshots are the visual spec; the text files are the functional spec.
+
 **Kit version 1.0.0 · For the receiving agent. Paste this whole file as the build prompt; run Step 0 + Step 1 first, in order, before any build step.**
 
 You are building a copy of the **SEO Audit Stage** for its new owner, in their Muse, on their account. The kit's files are your spec: `SCHEMA.md`, `EXECUTOR.md`, `KEYS.md`, `skills/` (bundled core skills — install them first), `README.md` (what the Space does).
